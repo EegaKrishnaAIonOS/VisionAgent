@@ -51,8 +51,15 @@ pip install vision-agent
 ```
 
 Note: Dont install vision-agent as a package(pip install vision-agent), you should install in local repo mode.
-Once you activated the virtual environment, on the root location, pip install -e .
-And also you should run the application from root location. Ex. python -m quickstart.source
+Once you activated the virtual environment, on the root location, run 
+```bash
+pip install -e .
+```
+And also you should run the application from root location. 
+For example. 
+```bash
+python -m quickstart.source
+```
 
 ## Quickstart: Prompt VisionAgent
 Follow this quickstart to learn how to prompt VisionAgent. After learning the basics, customize your prompt and workflow to meet your needs.
