@@ -34,29 +34,7 @@ The most important step is to [create an account](https://va.landing.ai/home) an
 
 ### Other Prerequisites
 - Python version 3.9 or higher
-- [Anthropic API key](#get-an-anthropic-api-key)
-- [Google API key](#get-a-google-api-key)
-
-### Why do I need Anthropic and Google API Keys?
-VisionAgent uses models from Anthropic and Google to respond to prompts and generate code. 
-
-
-When you run VisionAgent, the app will need to use your API keys to access the Anthropic and Google models. This ensures that any projects you run with VisionAgent aren’t limited by the rate limits in place with the LandingAI accounts, and it also prevents many users from overloading the LandingAI rate limits.
-
-Anthropic and Google each have their own rate limits and paid tiers. Refer to their documentation and pricing to learn more.
-
-> **_NOTE:_** In VisionAgent v1.0.2 and earlier, VisionAgent was powered by Anthropic Claude-3.5 and OpenAI o1. If using one of these VisionAgent versions, you get an OpenAI API key and set it as an environment variable.
-
-
-### Get an Anthropic API Key
-1. If you don’t have one yet, create an [Anthropic Console account](https://console.anthropic.com/).
-2. In the Anthropic Console, go to the [API Keys](https://console.anthropic.com/settings/keys) page.
-3. Generate an API key.
-
-### Get a Google API Key
-1. If you don’t have one yet, create a [Google AI Studio account](https://aistudio.google.com/).
-2. In Google AI Studio, go to the [Get API Key](https://aistudio.google.com/app/apikey) page.
-3. Generate an API key.
+- OPENAI_API_KEY
 
 
 ## Installation
@@ -71,6 +49,10 @@ Install with pip:
 ```bash
 pip install vision-agent
 ```
+
+Note: Dont install vision-agent as a package(pip install vision-agent), you should install in local repo mode.
+Once you activated the virtual environment, on the root location, pip install -e .
+And also you should run the application from root location. Ex. python -m quickstart.source
 
 ## Quickstart: Prompt VisionAgent
 Follow this quickstart to learn how to prompt VisionAgent. After learning the basics, customize your prompt and workflow to meet your needs.
